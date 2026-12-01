@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in to your account">
+  <title>Sign In | Acme</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="auth-page">
+    <section class="auth-card" aria-labelledby="login-title">
+      <a class="brand" href="index.html" aria-label="Acme home">
+        <span class="brand-mark">A</span>
+        <span>Acme</span>
+      </a>
+
+      <div class="auth-heading">
+        <p class="eyebrow">Welcome back</p>
+        <h1 id="login-title">Sign in to your account</h1>
+        <p>Enter your details to continue.</p>
+      </div>
+
+      <form id="login-form" novalidate>
+        <div class="form-group">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          <small class="field-error" id="email-error"></small>
+        </div>
+
+        <div class="form-group">
+          <div class="label-row">
+            <label for="password">Password</label>
+            <a href="#" id="forgot-password">Forgot password?</a>
+          </div>
+          <div class="password-field">
+            <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+            <button class="password-toggle" type="button" aria-label="Show password" aria-controls="password">
+              <span aria-hidden="true">Show</span>
+            </button>
+          </div>
+          <small class="field-error" id="password-error"></small>
+        </div>
+
+        <label class="checkbox-row">
+          <input id="remember" name="remember" type="checkbox">
+          <span>Remember me</span>
+        </label>
+
+        <p class="form-message" id="login-message" role="alert"></p>
+        <button class="primary-button" type="submit">Sign in</button>
+      </form>
+
+      <p class="auth-switch">Don't have an account? <a href="register.html">Create account</a></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
